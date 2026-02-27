@@ -1,0 +1,1 @@
+import{_ as s}from"./Cm6WsfQb.js";import{_ as a,c as _,a as r,b as t,w as c,e as m,o as p,d as u}from"./CF0tH5u0.js";const d={};function i(l,o){const e=s,n=m;return p(),_("div",null,[o[1]||(o[1]=r("h1",null," This is about page ",-1)),t(e),t(n,{to:"/"},{default:c(()=>[...o[0]||(o[0]=[u("to home",-1)])]),_:1})])}const N=a(d,[["render",i]]);export{N as default};
